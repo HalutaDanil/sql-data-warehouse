@@ -19,11 +19,17 @@ Team project on data warehouse design: temporal tables, SCD (Slowly Changing Dim
 
 ### ✨ Features
 
-| Exercise | Topic |\n|----------|-------|\n| ex00 | Warehouse schema creation |\n| ex01 | SCD Type 1 (overwrite) |
+| Exercise | Topic |
+|----------|-------|
+| ex00 | Warehouse schema creation |
+| ex01 | SCD Type 1 (overwrite) |
 
 ### 🚀 Quick Start
 
-```\nData Warehouse Architecture:\nSources (OLTP) → ETL Process → Data Mart (OLAP)\n```
+```
+Data Warehouse Architecture:
+Sources (OLTP) → ETL Process → Data Mart (OLAP)
+```
 
 ---
 
@@ -42,11 +48,17 @@ Team project on data warehouse design: temporal tables, SCD (Slowly Changing Dim
 
 ### ✨ Возможности
 
-| Задача | Тема |\n|--------|------|\n| ex00 | Создание схемы хранилища |\n| ex01 | SCD Type 1 (перезапись) |
+| Задача | Тема |
+|--------|------|
+| ex00 | Создание схемы хранилища |
+| ex01 | SCD Type 1 (перезапись) |
 
 ### 🚀 Быстрый старт
 
-```\nАрхитектура хранилища данных:\nИсточники (OLTP) → ETL процесс → Витрина данных (OLAP)\n```
+```
+Архитектура хранилища данных:
+Источники (OLTP) → ETL процесс → Витрина данных (OLAP)
+```
 
 ---
 

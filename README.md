@@ -11,19 +11,26 @@
 <a name="english"></a>
 ## 🇬🇧 English
 
-Team project on data warehouse design: temporal tables, SCD (Slowly Changing Dimensions), ETL processes, and analytical queries.
+A team project building a data warehouse from scratch: designing layers, handling slowly changing dimensions, and writing analytical queries across historical data.
 
-### 🛠️ Tech Stack
+### What was done
+
+| Task | What & Why |
+|------|-----------|
+| Warehouse Schema | Designed a layered DWH schema: ODS (operational data store), DDS (detailed data store), and DM (data marts). Separated raw ingestion from analytics. |
+| SCD Type 1 | Implemented Slowly Changing Dimension Type 1: overwrite old values with new ones. Simple but loses history. |
+| SCD Type 2 | Implemented SCD Type 2: tracked history with `valid_from` / `valid_to` dates. Preserved full historical timeline. |
+| ETL Process | Wrote SQL-based ETL to extract from source, transform, and load into DWH layers. Learned data cleaning and deduplication. |
+| Analytical Queries | Built reports across time dimensions. Aggregated historical data for trend analysis. |
+
+### Key takeaways
+- A **Data Warehouse** is not just a big database — it is a structured system with distinct layers and purposes.
+- **SCD Type 2** is the most common pattern for tracking historical changes in dimensions.
+- ETL is where most real-world data projects spend their time: cleaning, transforming, and reconciling source data.
+
+### Tech Stack
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
-
-### ✨ Features
-
-| Exercise | Topic |
-|----------|-------|
-| ex00 | Warehouse schema creation |
-| ex01 | SCD Type 1 (overwrite) |
-
 
 ---
 
@@ -34,19 +41,26 @@ Team project on data warehouse design: temporal tables, SCD (Slowly Changing Dim
 <a name="русский"></a>
 ## 🇷🇺 Русский
 
-Командный проект по проектированию хранилища данных: временные таблицы, SCD (Slowly Changing Dimensions), ETL-процессы и аналитические запросы.
+Командный проект по построению хранилища данных с нуля: проектирование слоёв, обработка медленно меняющихся измерений и написание аналитических запросов по историческим данным.
 
-### 🛠️ Стек технологий
+### Что было сделано
+
+| Задача | Что и зачем |
+|--------|-------------|
+| Схема хранилища | Спроектирована многослойная схема DWH: ODS (операционное хранилище), DDS (детальное хранилище) и DM (витрины данных). Разделение сырой загрузки и аналитики. |
+| SCD Type 1 | Реализовано Slowly Changing Dimension Type 1: перезапись старых значений новыми. Просто, но теряется история. |
+| SCD Type 2 | Реализовано SCD Type 2: отслеживание истории через `valid_from` / `valid_to`. Сохранена полная историческая временная линия. |
+| ETL-процесс | Написан SQL-based ETL для извлечения из источника, трансформации и загрузки в слои DWH. Изучена очистка и дедупликация данных. |
+| Аналитические запросы | Построены отчёты по временным измерениям. Агрегация исторических данных для анализа трендов. |
+
+### Ключевые выводы
+- **Хранилище данных** — это не просто большая база, а структурированная система с различными слоями и назначениями.
+- **SCD Type 2** — самый распространённый паттерн для отслеживания исторических изменений в измерениях.
+- ETL — это то, где реальные проекты данных проводят большую часть времени: очистка, трансформация и сверка исходных данных.
+
+### Стек технологий
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
-
-### ✨ Возможности
-
-| Задача | Тема |
-|--------|------|
-| ex00 | Создание схемы хранилища |
-| ex01 | SCD Type 1 (перезапись) |
-
 
 ---
 
